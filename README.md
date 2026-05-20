@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Nipun Induwara
 
-### 🎯 Aspiring Full-Stack Web Developer | MERN Stack | AI Integration Specialist
+### 🎯 Aspiring Full-Stack Web Developer | MERN Stack 
 
 I am a passionate developer focused on building modern, responsive, and intelligent web applications.
 
