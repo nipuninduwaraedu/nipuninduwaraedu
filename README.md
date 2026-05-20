@@ -1,87 +1,48 @@
 # 👋 Hi, I'm Nipun Induwara
 
-🎯 Aspiring Full-Stack Web Developer  
-💻 MERN Stack Developer  
-🤖 Building AI-Powered Web Applications  
+### 🎯 Aspiring Full-Stack Web Developer | MERN Stack | AI Integration Specialist
+
+I am a passionate developer focused on building modern, responsive, and intelligent web applications. I bridge the gap between clean user interfaces and scalable backend systems, with a strong focus on embedding AI-driven functionality into production-style apps.
 
 ---
 
-## 🚀 About Me
+## 🛠️ Tech Stack & Ecosystem
 
-I’m a passionate web developer focused on building modern, responsive, and intelligent web applications.
 
-I enjoy working across the full stack — from crafting clean user interfaces to designing scalable backend systems and integrating AI-driven features.
-
-My goal is to develop real-world, production-style applications that combine performance, usability, and smart functionality.
-
----
-
-## 🛠️ Tech Stack
-
-### 🌐 Frontend
-- HTML  
-- CSS
-- JavaScript
-- React.js    
+| Layer | Technologies |
+| :--- | :--- |
+| **🌐 Frontend** | HTML5 • CSS3 • JavaScript (ES6+) • React.js |
+| **⚙️ Backend & DB** | Node.js • Express.js • MongoDB |
+| **🤖 AI & Integration** | RESTful API Integration • AI-Enhanced Web Features |
 
 ---
 
-### ⚙️ Backend
-- Node.js  
-- Express.js  
+## 🚀 Future Roadmap & Next Journey
+
+I am actively expanding my engineering toolkit to bridge advanced web architecture with artificial intelligence:
+
+* **Next-Gen Frameworks**: Mastering Next.js architectural patterns for server-side rendering.
+* **Artificial Intelligence**: Designing RAG (Retrieval-Augmented Generation) systems and AI-enhanced applications.
+* **Core Languages**: Deepening Python skills focused on data structures, algorithms, and AI development.
+* **Cloud & Operations**: Learning robust web deployment strategies and production hosting.
 
 ---
 
-### 🗄️ Databases
-- MongoDB  
-- SQL  
+## 💼 Career Objectives
 
----
+I am actively seeking professional opportunities to contribute to engineering teams, build real-world products, and accelerate my growth:
 
-### 🤖 AI & Modern Technologies
-- LLM API Integration    
-- AI-Enhanced Web Features  
-
----
-
-## 💡 Core Competencies
-
-✅ Responsive & Modern UI Development  
-✅ Full-Stack Application Development  
-✅ AI Integration in Web Applications   
-
----
-
-## 📈 Currently Learning
-
-- Next.js patterns  
-- RAG system integration into website   
-- AI-enhanced application design
-- Python language ( data structure & algorithem , RAG system development)
-- Web deployment 
-
----
-
-## 🎯 Career Objective
-
-Seeking opportunities as a:
-
-👉 Web Development Intern  
-👉 Full-Stack Developer Intern  
-
-I’m eager to contribute to real-world projects, collaborate with teams, and continuously improve my engineering skills.
+* 🚀 **Web Development Intern**
+* 💻 **Full-Stack Developer Intern**
 
 ---
 
 ## 📫 Connect With Me
 
-- Linkedin:www.linkedin.com/in/nipun-induwara
-- Email: nipuninduwara.edu@gmail.com 
+Let's collaborate on combining **Web Development + AI** to build smarter digital experiences.
+
+* **LinkedIn**: [linkedin.com/in/nipun-induwara](https://linkedin.com)
+* **Email**: [nipuninduwara.edu@gmail.com](mailto:nipuninduwara.edu@gmail.com)
 
 ---
-
-I love combining **Web Development + AI** to build smarter digital experiences 🚀
-
----
-
-⭐ Thanks for visiting my profile!
+⚡ *Thanks for visiting my profile! Feel free to explore my repositories.*
