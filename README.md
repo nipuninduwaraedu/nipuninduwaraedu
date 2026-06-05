@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Nipun Induwara
 
-### 🎯 Aspiring Full-Stack Web Developer | MERN Stack 
+### 🎯 Aspiring Full-Stack Web Developer | MERN Stack | Python 
 
 I am a passionate developer focused on building modern, responsive, and intelligent web applications.
 
@@ -14,7 +14,6 @@ I am a passionate developer focused on building modern, responsive, and intellig
 | **🌐 Frontend** | HTML5 • CSS3 • JavaScript (ES6+) • React.js |
 | **⚙️ Backend & DB** | Node.js • Express.js • MongoDB |
 | **🤖 AI & Integration** | API Integration • AI-Enhanced Web Features |
-
 ---
 
 ## 🚀 Future Roadmap & Next Journey
