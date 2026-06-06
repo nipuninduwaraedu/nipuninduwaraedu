@@ -30,13 +30,16 @@ I am a passionate developer focused on building modern, responsive, and intellig
 
 ## 🚀 Future Roadmap & Next Journey
 
-```
-Current Focus                        Coming Next
-─────────────────────────────────────────────────────────
-✅ MERN Stack              →    ⏳ Next.js
-✅ Python Fundamentals     →    ⏳ Data Structures & Algorithms
-✅ AI-Enhanced Web Apps    →    ⏳ AI / ML Development
-```
+<div align="center">
+
+| Current Focus | Coming Next |
+|:---:|:---:|
+| ✅ MERN Stack | ⏳ Next.js |
+| ✅ Python Fundamentals | ⏳ Data Structures & Algorithms |
+| ✅ AI-Enhanced Web Apps | ⏳ AI / ML Development |
+| ✅ API Integration | ⏳ n8n Workflow Automation |
+
+</div>
 
 ---
 
@@ -59,8 +62,8 @@ I am actively seeking professional opportunities to build real-world products an
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-nipun--induwara-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nipun-induwara)
-[![Email](https://img.shields.io/badge/Email-nipuninduwara.edu%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nipuninduwara.edu@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nipun-induwara)
+[![Email](https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nipuninduwara.edu@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-nipuninduwaraedu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nipuninduwaraedu)
 
 </div>
