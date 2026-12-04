@@ -1,16 +1,37 @@
 <div align="center">
 
-# 👋 Hi, I'm Nipun Induwara
+<!-- ============ HEADER: Typing SVG ============ -->
+<a href="https://github.com/nipuninduwaraedu">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=AI+Researcher+%26+Builder;Autonomous+AI+Agents+%26+RAG+Systems;Local+AI+Models+%26+Deep+Learning" alt="Typing SVG" />
+</a>
 
-### 🎯 Aspiring Full-Stack Web Developer | MERN Stack | Python
+<br/>
 
-I am a passionate developer focused on building modern, responsive, and intelligent web applications.
+<!-- ============ PROFILE VIEWS ============ -->
+<img src="https://komarev.com/ghpvc/?username=nipuninduwaraedu&color=3B82F6&style=flat-square&label=Profile+Views" alt="Profile Views" />
 
-<br>
+<br/><br/>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=3B82F6&center=true&vCenter=true&width=500&lines=Full-Stack+Web+Developer+in+Progress...;MERN+Stack+%7C+Python+%7C+AI+Integration;Building+real-world+projects+%F0%9F%9A%80)
+<!-- ============ CONTACT BADGES ============ -->
+<a href="https://linkedin.com/in/nipun-induwara">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:nipuninduwara.edu@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/nipuninduwaraedu">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
 </div>
+
+---
+
+## 👋 Hi, I'm Nipun Induwara
+
+I'm an undergraduate student at **SLIIT** (Sri Lanka Institute of Information Technology), based in **Sri Lanka** 🇱🇰.
+
+I research and build **Autonomous AI Agents, Machine Learning, Deep Learning, RAG Systems, and Local AI Systems**, running models locally, all in **Python**. I care about understanding how these systems work under the hood, then turning that into things that actually run.
 
 ---
 
@@ -18,62 +39,96 @@ I am a passionate developer focused on building modern, responsive, and intellig
 
 <div align="center">
 
-| Layer | Technologies |
-|:---|:---|
-| 🌐 **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black) |
-| ⚙️ **Backend & DB** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
-| 🤖 **AI & Integration** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![API](https://img.shields.io/badge/API%20Integration-FF6B6B?style=flat-square) ![AI](https://img.shields.io/badge/AI--Enhanced%20Features-8B5CF6?style=flat-square) |
+<table>
+  <tr>
+    <td align="center" width="33%"><b>🧠 AI, ML & Deep Learning</b></td>
+    <td align="center" width="33%"><b>🤖 Agentic & Local AI</b></td>
+    <td align="center" width="33%"><b>⚙️ Backend & Web Foundation</b></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /><br/>
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" /><br/>
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" /><br/>
+      <img src="https://img.shields.io/badge/Machine_Learning-3B82F6?style=for-the-badge" alt="Machine Learning" /><br/>
+      <img src="https://img.shields.io/badge/Deep_Learning-8B5CF6?style=for-the-badge" alt="Deep Learning" />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://img.shields.io/badge/Autonomous_AI_Agents-10B981?style=for-the-badge" alt="Autonomous AI Agents" /><br/>
+      <img src="https://img.shields.io/badge/RAG_Systems-F59E0B?style=for-the-badge" alt="RAG Systems" /><br/>
+      <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" /><br/>
+      <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /><br/>
+      <img src="https://img.shields.io/badge/LangChain_/_LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain / LangGraph" />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" /><br/>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /><br/>
+      <img src="https://img.shields.io/badge/REST_APIs-6B7280?style=for-the-badge" alt="REST APIs" /><br/>
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" /><br/>
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+    </td>
+  </tr>
+</table>
 
 </div>
 
 ---
 
-## 🚀 Future Roadmap & Next Journey
+## 🗺️ Research & Learning Roadmap
 
 <div align="center">
 
-| Current Focus | Coming Next |
-|:---:|:---:|
-| ✅ MERN Stack | ⏳ Next.js |
-| ✅ Python Fundamentals | ⏳ Data Structures & Algorithms |
-| ✅ AI-Enhanced Web Apps | ⏳ AI / ML Development |
-| ✅ API Integration | ⏳ n8n Workflow Automation |
+<table>
+  <tr>
+    <td align="center" width="50%"><b>🔬 Current Focus</b></td>
+    <td align="center" width="50%"><b>🚀 Coming Next</b></td>
+  </tr>
+  <tr>
+    <td valign="top">
+      🐍 Python for AI/ML<br/>
+      📊 ML & DL Fundamentals<br/>
+      💻 Local AI Models (Ollama / Hugging Face)<br/>
+      🔎 RAG Pipelines
+    </td>
+    <td valign="top">
+      🤝 Multi-Agent Architectures<br/>
+      🎛️ Fine-Tuning LLMs<br/>
+      📝 Research Publications
+    </td>
+  </tr>
+</table>
 
 </div>
 
 ---
 
-## 💼 Career Objectives
-
-I am actively seeking professional opportunities to build real-world products and accelerate my growth:
+## 🎯 Career & Research Objectives
 
 <div align="center">
 
-| Role | Type |
-|:---:|:---:|
-| 🚀 Web Development Intern | Full-time / Part-time |
-| 💻 Full-Stack Developer Intern | Full-time / Part-time |
+<table>
+  <tr>
+    <td align="center" width="33%"><b>💼 AI / ML Internships</b></td>
+    <td align="center" width="33%"><b>🔬 AI Research Collaborations</b></td>
+    <td align="center" width="33%"><b>🤖 Agentic Systems Engineering</b></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">Hands-on experience building and shipping machine learning systems</td>
+    <td align="center" valign="top">Working with researchers and peers on open problems in AI</td>
+    <td align="center" valign="top">Designing autonomous agents and RAG-powered applications</td>
+  </tr>
+</table>
 
 </div>
 
 ---
 
-## 📫 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nipun-induwara)
-[![Email](https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nipuninduwara.edu@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-nipuninduwaraedu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nipuninduwaraedu)
-
-</div>
+<!-- Featured Projects & Achievements coming soon -->
 
 ---
 
 <div align="center">
 
-⚡ *Thanks for visiting my profile! Feel free to explore my repositories.*
-
-![Profile views](https://komarev.com/ghpvc/?username=nipuninduwaraedu&color=3B82F6&style=flat-square&label=Profile+Views)
+📫 **Let's connect:** [LinkedIn](https://linkedin.com/in/nipun-induwara) · [Email](mailto:nipuninduwara.edu@gmail.com) · [GitHub](https://github.com/nipuninduwaraedu)
 
 </div>
